@@ -41,3 +41,20 @@
         display: block;
     }
 }
+
+@layer layout {
+    body {
+        background-color: var(--clr-primary-950);
+        font-family: var(--ff-base);
+        font-size: var(--fs-400);
+        font-weight: var(--fw-reg);
+        display: grid;
+        place-items: center;
+    }
+
+    main {
+        margin-inline: 2rem;
+        border-radius: .75rem;
+        overflow: hidden;
+    }
+}
