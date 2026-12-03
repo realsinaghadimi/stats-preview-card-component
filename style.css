@@ -54,10 +54,11 @@
     }
 
     main {
+        display: grid;
+        width: min(100%, 29rem);
         margin-inline: 2rem;
         border-radius: 0.75rem;
         overflow: hidden;
-        max-width: 29rem;
     }
 
     .card__image {
@@ -65,8 +66,15 @@
     }
 
     .card__image img {
+        object-fit: cover;
         mix-blend-mode: multiply;
         opacity: 0.75;
+    }
+
+    .card__image picture,
+    .card__image img {
+        width: 100%;
+        height: 100%;
     }
 
     .card__content {
@@ -111,5 +119,34 @@
         display: grid;
         gap: 2rem;
         font-family: var(--ff-accent);
+    }
+
+    /* DESKTOP MODE */
+
+    @media (min-width: 48rem) {
+        main {
+            grid-template-columns: 1fr 1fr;
+            width: min(100%, 69.5rem);
+            min-height: 28rem;
+        }
+        .card__image {
+            grid-column: 2;
+            grid-row: 1;
+        }
+
+        .card__content {
+            grid-column: 1;
+            grid-row: 1;
+            justify-content: space-between;
+            gap: 2rem;
+            padding: clamp(2.5rem, 5vw, 4.5rem);
+            text-align: left;
+        }
+
+        .card__stats {
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 1rem;
+        }
     }
 }
