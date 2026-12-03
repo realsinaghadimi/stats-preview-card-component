@@ -75,6 +75,10 @@
         text-align: center;
     }
 
+    h1 span {
+        color: var(--clr-primary-500);
+    }
+    
     h1,
     .companies > p,
     .templates > p,
