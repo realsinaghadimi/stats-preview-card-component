@@ -54,16 +54,44 @@
 
     main {
         margin-inline: 2rem;
-        border-radius: .75rem;
+        border-radius: 0.75rem;
         overflow: hidden;
     }
 
     .card__image {
         background-color: var(--clr-primary-500);
     }
-    
+
     .card__image img {
         mix-blend-mode: multiply;
         opacity: 0.75;
+    }
+
+    .card__content {
+        display: grid;
+        gap: 2rem;
+        background-color: var(--clr-primary-900);
+        padding: 3rem;
+        text-align: center;
+    }
+
+    h1,
+    .companies > p,
+    .templates > p,
+    .queries > p {
+        color: var(--clr-neutral-100);
+        font-weight: var(--fw-bold);
+        font-size: var(--fs-600);
+    }
+
+    .card__content > p {
+        color: var(--clr-neutral-150);
+    }
+
+    .companies > span,
+    .templates > span,
+    .queries > span {
+        color: var(--clr-neutral-200);
+        text-transform: uppercase;
     }
 }
