@@ -94,4 +94,9 @@
         color: var(--clr-neutral-200);
         text-transform: uppercase;
     }
+
+    .card__stats {
+        display: grid;
+       gap: 2rem;
+    }
 }
