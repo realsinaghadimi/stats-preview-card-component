@@ -57,4 +57,13 @@
         border-radius: .75rem;
         overflow: hidden;
     }
+
+    .card__image {
+        background-color: var(--clr-primary-500);
+    }
+    
+    .card__image img {
+        mix-blend-mode: multiply;
+        opacity: 0.75;
+    }
 }
